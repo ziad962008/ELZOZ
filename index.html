@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ziad | اعمل موقعك بـ 100ج بس 🔥 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+body{background:radial-gradient(circle at 50% 0%, #0a2a6b 0%, #000 45%, #3a0000 100%);color:#fff;text-align:center;padding:20px;min-height:100vh;overflow-x:hidden;perspective:1200px}
+.logo{font-size:46px;font-weight:900;margin:10px 0;transform:rotateX(8deg);text-shadow:0 5px 0 #001a3a, 0 10px 20px #00BFFF, 0 0 40px #00BFFF}
+.logo span{color:#00BFFF}
+.big{font-size:30px;font-weight:900;line-height:1.4;text-shadow:0 4px 0 #000, 0 8px 25px #00BFFF}
+.big span{color:#00BFFF;font-size:42px;text-shadow:0 4px 0 #000, 0 0 30px #00BFFF, 0 10px 30px #00BFFF}
+.sub{margin-top:8px;font-size:17px;color:#dbeafe}
+.box{background:linear-gradient(145deg,#111,#000);color:#fff;border:2px solid #00BFFF;border-radius:25px;padding:20px;max-width:500px;margin:20px auto;text-align:right;box-shadow:0 20px 40px rgba(0,191,255,.4), inset 0 1px 0 rgba(255,255,255,.3);transform:rotateX(4deg)}
+.box h2{text-align:center;color:#00BFFF;margin-bottom:12px;text-shadow:0 0 15px #00BFFF}
+.step{background:#001a3a;border:1px solid #00BFFF;border-radius:15px;padding:12px;margin:10px 0;font-weight:800;line-height:1.6;color:#fff;box-shadow:0 5px 15px rgba(0,0,0,.5)}
+.step b{color:#00BFFF;font-size:18px}
+.cash{background:linear-gradient(145deg,#ff2a2a,#8b0000);color:#fff;text-align:center;padding:15px;border-radius:15px;font-size:22px;font-weight:900;margin:10px 0;box-shadow:0 10px 25px rgba(200,30,30,.6), inset 0 2px 0 rgba(255,255,255,.4);transform:translateZ(20px)}
+.cash span{font-size:26px;letter-spacing:2px}
+input,select{width:100%;padding:13px;border-radius:15px;border:2px solid #00BFFF;background:#000;color:#fff;margin-bottom:10px;text-align:center;font-family:'Cairo';font-size:16px;font-weight:900;box-shadow:inset 0 3px 10px rgba(0,0,0,.8)}
+input::placeholder{color:#888}
+button{width:100%;background:linear-gradient(145deg,#00d4ff,#0077ff);color:#fff;border:none;padding:15px;border-radius:20px;font-weight:900;font-size:19px;cursor:pointer;font-family:'Cairo';box-shadow:0 8px 0 #0044aa, 0 15px 25px rgba(0,191,255,.5);transition:.15s}
+button:active{transform:translateY(6px);box-shadow:0 2px 0 #0044aa}
+.copy{margin-top:10px;background:linear-gradient(145deg,#ff2a2a,#8b0000);color:#fff;border:none;padding:10px 20px;border-radius:20px;font-weight:900;cursor:pointer;width:100%;box-shadow:0 6px 0 #5a0000}
+.note{background:linear-gradient(90deg,#00BFFF,#000,#c81e1e);color:#fff;padding:12px;border-radius:15px;font-weight:900;margin:15px auto;max-width:500px;line-height:1.7;border:1px solid #00BFFF;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+/* 3D ادفعلي */
+.pay-box{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:linear-gradient(145deg,#111,#000);border:2px solid #00BFFF;border-radius:25px;padding:25px;max-width:620px;margin:25px auto;box-shadow:0 25px 50px rgba(0,191,255,.35), 0 25px 50px rgba(200,30,30,.25), inset 0 1px 0 rgba(255,255,255,.3);transform:rotateX(6deg) rotateY(-2deg);transform-style:preserve-3d}
+.pay-img{width:135px;height:135px;object-fit:cover;border-radius:50%;border:5px solid #c81e1e;box-shadow:0 15px 30px rgba(200,30,30,.7), 0 0 0 5px #000, 0 0 30px #c81e1e;transform:translateZ(40px) rotateY(-8deg);transition:.3s}
+.pay-img:hover{transform:translateZ(60px) scale(1.1) rotateY(0deg)}
+.pay-img.me{border-color:#00BFFF;box-shadow:0 15px 30px rgba(0,191,255,.7), 0 0 0 5px #000, 0 0 30px #00BFFF;width:155px;height:155px;transform:translateZ(50px) rotateY(8deg)}
+.pay-img.me:hover{transform:translateZ(70px) scale(1.1) rotateY(0deg)}
+.pay-arrow{font-size:60px;animation:arrow3D 0.7s infinite alternate;text-align:center;line-height:1.1;transform:translateZ(60px);text-shadow:0 5px 0 #000, 0 10px 20px #00BFFF}
+@keyframes arrow3D{from{transform:translateX(-10px) translateZ(50px) rotateY(-15deg) scale(1)}to{transform:translateX(10px) translateZ(80px) rotateY(15deg) scale(1.25)}}
+.pay-text{text-align:center;font-weight:900;color:#fff;width:100%;margin-top:8px;font-size:20px;text-shadow:0 3px 0 #000}
+.pay-text span{color:#00BFFF;font-size:22px}
+.pay-btn{background:linear-gradient(145deg,#ff2a2a,#8b0000);color:#fff;border:none;padding:13px 28px;border-radius:50px;font-weight:900;font-size:17px;cursor:pointer;margin-top:10px;font-family:'Cairo';width:auto;box-shadow:0 8px 0 #5a0000, 0 15px 25px rgba(200,30,30,.5)}
+.pay-btn:active{transform:translateY(6px);box-shadow:0 2px 0 #5a0000}
+.wa{margin-top:10px;display:inline-block;background:linear-gradient(145deg,#00d4ff,#0077ff);color:#fff;padding:14px 28px;border-radius:50px;text-decoration:none;font-weight:900;box-shadow:0 8px 0 #0044aa, 0 15px 25px rgba(0,191,255,.5)}
+.float{animation:float3D 2.5s ease-in-out infinite}
+@keyframes float3D{0%,100%{transform:translateY(0) rotateX(4deg)}50%{transform:translateY(-8px) rotateX(8deg)}}
+</style>
+</head>
+<body>
+
+<div class="logo float">💻 اعمل <span>موقعك</span> 💻</div>
+<div class="big">موقع زي موقع مكتبة النجاح<br><span>بـ 100 جنيه بس 🔥</span></div>
+<p class="sub">اسمك، صورتك، شغلك، أسعارك، زرار واتساب، وكل حاجة - بتاع Ziad</p>
+
+<div class="pay-box">
+  <div style="text-align:center;transform:translateZ(30px)">
+    <img src="abdo.jpg" class="pay-img" alt="Abdo">
+    <div style="color:#fff;font-weight:900;margin-top:8px;text-shadow:0 3px 0 #000">أخويا Abdo 😅</div>
+    <div style="color:#ff6b6b;font-size:13px;font-weight:800">عايز موقع لمكتبة النجاح - أفوه</div>
+  </div>
+
+  <div class="pay-arrow">⬅️<br><span style="font-size:16px;font-weight:900;color:#00BFFF;text-shadow:0 0 15px #00BFFF">ادفعلي 💸</span><br>💰</div>
+
+  <div style="text-align:center;transform:translateZ(30px)">
+    <img src="ziad.jpg" class="pay-img me" alt="Ziad">
+    <div style="color:#fff;font-weight:900;margin-top:8px;text-shadow:0 3px 0 #000">أنا Ziad 😎</div>
+    <div style="color:#00BFFF;font-size:13px;font-weight:800">هعمل لك الموقع بـ 100ج بس</div>
+  </div>
+
+  <div class="pay-text">Abdo: <span>عايز موقع؟</span> - Ziad: <span style="color:#ff6b6b">ادفعلي الأول 😉💸</span></div>
+  <button class="pay-btn" onclick="window.open('https://wa.me/201159805487?text=السلام%20عليكم%20يا%20زياد%20هدفع%20الـ%20100ج%20وعايز%20موقعي','_blank')">💸 ادفع 100ج وخد موقعك يا Abdo</button>
+</div>
+
+<div class="box">
+<h2>📋 اطلب موقعك في 3 خطوات</h2>
+<div class="step"><b>1 - ادفع 100ج</b><br>حول 100ج على فودافون كاش على الرقم ده:</div>
+<div class="cash">📱 01102357838<br><span>فودافون كاش - Ziad</span></div>
+<button class="copy" onclick="copyNum()">📋 دوس هنا لنسخ رقم الدفع</button>
+<div class="step"><b>2 - املأ البيانات دي</b></div>
+<input id="name" placeholder="اسمك ايه؟ مثال: Abdo">
+<input id="shop" placeholder="اسم المحل / المشروع؟ مثال: مكتبة النجاح">
+<select id="type">
+<option>نوع الموقع ايه؟</option>
+<option>مكتبة</option>
+<option>محل موبايلات</option>
+<option>محل ملابس</option>
+<option>مطعم / كافيه</option>
+<option>صيدلية / دكتور</option>
+<option>كوافير / بيوتي</option>
+<option>حاجة تانية</option>
+</select>
+<input id="phone" placeholder="رقم واتسابك؟ مثال: 01xxxxxxxxx">
+<div class="step"><b>3 - دوس ابعت الطلب</b><br>هيوصلك رسالة على واتساب Ziad على رقم 01159805487، ابعت له سكرين شوت الدفع، وهيبعت لك كود الاستلام وموقعك خلال 24 ساعة</div>
+<button onclick="sendOrder()">ابعت الطلب لـ Ziad واتساب 💬</button>
+<p id="msg" style="text-align:center;color:#00BFFF;font-weight:900;margin-top:10px;display:none">تمام يا بطل ❤️ ابعت سكرين شوت الدفع لـ Ziad على واتساب 01159805487</p>
+</div>
+
+<div class="note">⚡ لو دفعت دلوقتي، موقعك هيكون جاهز بكرة<br>🎁 أول واحد هو Abdo - مكتبة النجاح في أفوه<br>📞 رقم Abdo: 01102357484<br>💬 واتساب Ziad: 01159805487</div>
+<a class="wa" href="https://wa.me/201159805487?text=السلام%20عليكم%20يا%20زياد%20عايز%20اعمل%20موقع%20بـ%20100ج">💬 اسأل Ziad قبل ما تدفع</a>
+<p style="margin-top:15px;color:#7fb3ff">© 2026 Ziad - بيعمل مواقع 3D 🔥</p>
+
+<script>
+function copyNum(){
+  navigator.clipboard.writeText("01102357838");
+  alert("تم نسخ رقم الدفع 01102357838 ✅ حول عليه 100ج لـ Ziad");
+}
+function sendOrder(){
+  let name = document.getElementById("name").value.trim();
+  let shop = document.getElementById("shop").value.trim();
+  let type = document.getElementById("type").value;
+  let phone = document.getElementById("phone").value.trim();
+  if(!name || !shop || !phone){ alert("املأ اسمك واسم المحل ورقمك يا بطل 😍"); return; }
+  document.getElementById("msg").style.display="block";
+  let text = "السلام عليكم يا زياد 🔥\nعايز اعمل موقع بـ 100ج\n\nاسمي: " + name + "\nاسم المحل: " + shop + "\nنوع الموقع: " + type + "\nرقمي: " + phone + "\n\nانا دفعت 100ج فودافون كاش على 01102357838، وهبعت لك سكرين شوت الدفع دلوقتي";
+  setTimeout(()=>{ window.open("https://wa.me/201159805487?text="+encodeURIComponent(text), "_blank"); }, 600);
+}
+</script>
+</body>
+  </html>
